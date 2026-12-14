@@ -1,0 +1,48 @@
+=== Training JAX SAC (sac6d_jax_dense_250m | reward=dense | steps=250000000 | seed=67) ===
+/home/nkhandker/projects/rl-pads/src/rl_pads/padsjaxtrain.py:379: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  linear.bias.data = torch.as_tensor(np.asarray(layer["bias"]), dtype = torch.float32)
+/home/nkhandker/projects/rl-pads/.venv/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+10000128 steps, 3432 steps/s, {'actor_loss': 15.3596, 'alpha': 0.0474, 'alpha_loss': 0.0046, 'buffer_current_size': 950019.1875, 'critic_loss': 4.8007}
+20000128 steps, 4117 steps/s, {'actor_loss': -25.3178, 'alpha': 0.0295, 'alpha_loss': 0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.1045}
+30000128 steps, 7097 steps/s, {'actor_loss': -25.3835, 'alpha': 0.027, 'alpha_loss': 0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.1002}
+40000128 steps, 7277 steps/s, {'actor_loss': -25.824, 'alpha': 0.0288, 'alpha_loss': -0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.0897}
+50000128 steps, 7292 steps/s, {'actor_loss': -25.2551, 'alpha': 0.0317, 'alpha_loss': 0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.0617}
+60000128 steps, 7674 steps/s, {'actor_loss': -24.5704, 'alpha': 0.0346, 'alpha_loss': -0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.0774}
+70000128 steps, 7552 steps/s, {'actor_loss': -24.2094, 'alpha': 0.038, 'alpha_loss': -0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.0621}
+80000128 steps, 7626 steps/s, {'actor_loss': -23.8499, 'alpha': 0.0399, 'alpha_loss': -0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.1211}
+90000128 steps, 7377 steps/s, {'actor_loss': -24.2444, 'alpha': 0.0411, 'alpha_loss': 0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.1143}
+100000128 steps, 7473 steps/s, {'actor_loss': -23.8961, 'alpha': 0.0412, 'alpha_loss': -0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.0839}
+110000128 steps, 7697 steps/s, {'actor_loss': -22.871, 'alpha': 0.0454, 'alpha_loss': -0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.0989}
+120000128 steps, 7702 steps/s, {'actor_loss': -22.8586, 'alpha': 0.0461, 'alpha_loss': 0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.0817}
+130000128 steps, 7709 steps/s, {'actor_loss': -22.5175, 'alpha': 0.0452, 'alpha_loss': 0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.1142}
+140000128 steps, 7700 steps/s, {'actor_loss': -23.671, 'alpha': 0.0464, 'alpha_loss': -0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.0916}
+150000128 steps, 7703 steps/s, {'actor_loss': -23.4404, 'alpha': 0.0468, 'alpha_loss': 0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.0515}
+160000128 steps, 7706 steps/s, {'actor_loss': -24.1844, 'alpha': 0.0443, 'alpha_loss': 0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.0123}
+170000128 steps, 7701 steps/s, {'actor_loss': -23.5499, 'alpha': 0.0453, 'alpha_loss': 0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.115}
+180000128 steps, 7702 steps/s, {'actor_loss': -23.3162, 'alpha': 0.0479, 'alpha_loss': -0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.086}
+190000128 steps, 7679 steps/s, {'actor_loss': -22.2895, 'alpha': 0.0535, 'alpha_loss': -0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.1825}
+200000128 steps, 7701 steps/s, {'actor_loss': -22.2785, 'alpha': 0.0539, 'alpha_loss': 0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.1471}
+210000128 steps, 7706 steps/s, {'actor_loss': -21.8688, 'alpha': 0.0544, 'alpha_loss': 0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.2151}
+220000128 steps, 7700 steps/s, {'actor_loss': -22.997, 'alpha': 0.05, 'alpha_loss': 0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.2085}
+230000128 steps, 7702 steps/s, {'actor_loss': -23.8829, 'alpha': 0.0503, 'alpha_loss': -0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.1603}
+240000128 steps, 7703 steps/s, {'actor_loss': -23.0973, 'alpha': 0.0517, 'alpha_loss': 0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.2126}
+250000000 steps, 7641 steps/s, {'actor_loss': -23.0527, 'alpha': 0.0502, 'alpha_loss': 0.0, 'buffer_current_size': 1000000.0, 'critic_loss': 1.1707}
+
+ Results saved in results/sac6d_jax_dense_250m
+=== Running Unified 1,000-Drop JAX Monte Carlo Eval on CPU ===
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+r_jax_ppo_dense : 1000 / 1000 drops completed in 7 s
+r_jax_ppo_sparse : 1000 / 1000 drops completed in 5 s
+
+ Results saved in results/sac6d_jax_dense_mc1000_cpu
+==============================================================================
+Done! Review outputs with 'git status', then push using YOUR OWN GitHub login:
+  git checkout -b results/sac6d-jax-dense
+  git add results/
+  git commit -m 'Add JAX SAC (dense) 250M training and 1000-drop CPU eval results'
+  git push -u origin results/sac6d-jax-dense
+==============================================================================

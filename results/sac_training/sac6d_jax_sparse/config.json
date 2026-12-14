@@ -1,0 +1,22 @@
+{
+ "name": "sac6d_jax_sparse",
+ "sim": "6dof",
+ "algorithm": "SAC",
+ "reward": "sparse",
+ "obs": "state15",
+ "timesteps": 100000000,
+ "lanes": 256,
+ "gamma": 0.99,
+ "seed": 67,
+ "save_every": 1000000,
+ "resume": false,
+ "batch_size": 2560,
+ "grad_updates_per_step": 26,
+ "learning_rate": 0.0003,
+ "tau": 0.005,
+ "min_replay_size": 100,
+ "max_replay_size": 1000000,
+ "normalize_observations": false,
+ "normalize_reward": false,
+ "backend": "jax"
+}

@@ -1,0 +1,16 @@
+{
+ "name": "sac_6dof_v2_mc_run2",
+ "drops": 200,
+ "agents": [
+  "a6d"
+ ],
+ "workers": 20,
+ "sim": "6dof",
+ "wind": "tempered",
+ "h0": 300,
+ "wind_multiplier": 7.0,
+ "estimation_error": 0.0,
+ "sequential_wind": false,
+ "seed": 67,
+ "git_commit": "5fba28c"
+}
